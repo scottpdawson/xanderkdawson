@@ -56,15 +56,13 @@ eleventyNavigation:
 
 Xander Dawson is a woodwind doubler based in Boston and New York City, specializing in musical theatre, cabaret, and commercial performance.
 
-He has performed on the tours of Ghostbusters in Concert, Dirty Dancing the Musical, The Music Man, The Great Gatsby, and The Rock Orchestra. His experience also includes cruise ship performance with Explora Journeys, including as Reed I and Company Manager for the inaugural cast opening the company’s first ship, MSC Explora I, and with Azamara Cruises.
+He has performed on the tours of Death Becomes Her, Ghostbusters in Concert, Dirty Dancing the Musical, The Music Man, The Great Gatsby, and The Rock Orchestra. His experience also includes cruise ship performance with Explora Journeys, including as Reed I and Company Manager for the inaugural cast opening the company's first ship, MSC Explora I, and with Azamara Cruises.
 
-His regional and collegiate credits include Ogunquit Playhouse, Umbrella Arts Center, Emerson College, Wheelock Family Theatre, Berklee College of Music, Boston University, and New York cabaret venues such as The Green Room 42 and 54 Below. He has also served as Associate Music Director of the [Berklee Broadway Band](https://www.instagram.com/the_broadway_band).
+His regional and collegiate credits include Ogunquit Playhouse, Umbrella Arts Center, Emerson College, Wheelock Family Theatre, Berklee College of Music, Boston University, and New York cabaret venues such as The Green Room 42 and 54 Below. He has also served as Associate Music Director of the Berklee Broadway Band.
 
 Outside of music, Xander has served as Head Resident Assistant for Berklee College of Music housing, overseeing a team of Resident Assistants and managing schedules for the student community, and was recognized as Head Resident Assistant of the Year. He has also worked as a Core Music Tutor at Boston Conservatory at Berklee, supporting undergraduate and graduate students in music theory and ear training, and served as an Admissions Ambassador, leading campus tours and connecting with prospective students.
 
-Xander holds a Bachelor of Music in Saxophone Performance, with a minor in Psychology, Summa Cum Laude, from Boston Conservatory at Berklee, where he studied with [Philipp Stäudlin](https://bostonconservatory.berklee.edu/directory/philipp-st%C3%A4udlin). He is available for pit orchestras, touring productions, session recording, and arranging/copying. Please don’t hesitate to [get in touch for any inquiries](/contact/).
-
-<blockquote><i>“The sax playing is the stand-out on this track, balanced pushy harsh notes along with the most delicate of touches. The sax soars away with the melody in a raspy, improvised, tonal reflection of the original theme, almost delicate in its note placement. A gorgeous sax-led section adds variation and reflection.”</i><br />— Sammy Stein, <i>United Kingdom</i>, Jazz Views Reviews</blockquote>
+Xander holds a Bachelor of Music in Saxophone Performance, with a minor in Psychology, Summa Cum Laude, from Boston Conservatory at Berklee, where he studied with [Philipp Stäudlin](https://bostonconservatory.berklee.edu/directory/philipp-st%C3%A4udlin). He is available for pit orchestras, touring productions, session recording, and arranging/copying. Please don't hesitate to get in touch for any inquiries.
 
   </article>
 </section>
